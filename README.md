@@ -8,8 +8,7 @@
 ![ETAP](https://img.shields.io/badge/ETAP-004A99?style=for-the-badge&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-![Girl Power](https://img.shields.io/badge/Girl%20Engineer-💖-pink?style=for-the-badge)
-![STEM](https://img.shields.io/badge/Women%20in%20STEM-⚡-purple?style=for-the-badge)
+![Girl Power](https://img.shields.io/badge/WOMEN%20IN%20STEM-💖-pink?style=for-the-badge)
 
 
 
