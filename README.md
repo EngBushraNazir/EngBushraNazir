@@ -1,5 +1,5 @@
 ## Hi there 👋, I'm Bushra ✨
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=BushraTech&show_icons=true&theme=radical)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=EngBushraNazir&show_icons=true&theme=radical)
 
 
 <!--
