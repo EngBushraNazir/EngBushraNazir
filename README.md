@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/URL-TO-YOUR-GIF.gif" width="200" alt="Girl Engineer">
-</p>
-
-## Hi there 👋, I'm Bushra ✨
+# Hi there, I'm Bushra ✨
 ### 🛠️ Languages & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
