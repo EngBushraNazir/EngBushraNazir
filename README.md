@@ -10,7 +10,8 @@
 ####
 ![Girl Power](https://img.shields.io/badge/WOMEN%20IN%20STEM-💖-pink?style=for-the-badge)
 #####
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=EngBushraNazir&show_icons=true&theme=rose_pine)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=EngBushraNazir&show_icons=true&theme=radical)
+
 
 
 
