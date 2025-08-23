@@ -1,4 +1,6 @@
 # Hi there, I'm Bushra ✨
+![Snake animation](https://github.com/Nistavilo/Nistavilo/blob/output/github-contribution-grid-snake.svg)
+
 ### 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
